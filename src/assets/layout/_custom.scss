@@ -1,0 +1,25 @@
+.navbar-custom-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+.navbar-custom-scroll {
+    -ms-overflow-style: none;
+}
+
+@include media-breakpoint-down(md) {
+    .custom-header-md-open {
+        position: absolute;
+        top: 100%;
+        right: 0px;
+        left: 0px;
+    }
+}
+
+// 產品圖片桌機版尺寸設定
+@media (min-width: 1200px) {
+    .custom-frame {
+        width: 300px;
+        height: 180px;
+        object-fit: cover;
+    }
+}
